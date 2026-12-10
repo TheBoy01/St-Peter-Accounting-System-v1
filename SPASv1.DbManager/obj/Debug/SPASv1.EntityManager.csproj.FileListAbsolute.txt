@@ -1,0 +1,10 @@
+C:\Users\rob\Documents\Visual Studio 2010\Projects\SPASv1\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.dll.config
+C:\Users\rob\Documents\Visual Studio 2010\Projects\SPASv1\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.dll
+C:\Users\rob\Documents\Visual Studio 2010\Projects\SPASv1\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.pdb
+C:\Users\rob\Documents\Visual Studio 2010\Projects\SPASv1\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.dll
+C:\Users\rob\Documents\Visual Studio 2010\Projects\SPASv1\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.pdb
+C:\SPASv1_Working_Copy\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.dll.config
+C:\SPASv1_Working_Copy\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.dll
+C:\SPASv1_Working_Copy\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.pdb
+C:\SPASv1_Working_Copy\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.dll
+C:\SPASv1_Working_Copy\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.pdb

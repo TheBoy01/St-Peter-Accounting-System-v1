@@ -1,0 +1,10 @@
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Service.dll
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Service.pdb
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\Newtonsoft.Json.dll
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Domain.dll
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Repository.dll
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Domain.pdb
+C:\SPASv1 Live Dev\SPASv1.Service\bin\Debug\SPASv1.Repository.pdb
+C:\SPASv1 Live Dev\SPASv1.Service\obj\Debug\SPASv1.Service.csprojResolveAssemblyReference.cache
+C:\SPASv1 Live Dev\SPASv1.Service\obj\Debug\SPASv1.Service.dll
+C:\SPASv1 Live Dev\SPASv1.Service\obj\Debug\SPASv1.Service.pdb

@@ -1,0 +1,7 @@
+C:\SPASv1 Live Dev\SPASv1.Repository\bin\Debug\SPASv1.Repository.dll
+C:\SPASv1 Live Dev\SPASv1.Repository\bin\Debug\SPASv1.Repository.pdb
+C:\SPASv1 Live Dev\SPASv1.Repository\bin\Debug\SPASv1.Domain.dll
+C:\SPASv1 Live Dev\SPASv1.Repository\bin\Debug\SPASv1.Domain.pdb
+C:\SPASv1 Live Dev\SPASv1.Repository\obj\Debug\SPASv1.Repository.csprojResolveAssemblyReference.cache
+C:\SPASv1 Live Dev\SPASv1.Repository\obj\Debug\SPASv1.Repository.dll
+C:\SPASv1 Live Dev\SPASv1.Repository\obj\Debug\SPASv1.Repository.pdb

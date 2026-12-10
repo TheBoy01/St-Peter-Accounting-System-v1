@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C81A5018-B992-470C-930C-802F36871B53}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SPASv1.Service</RootNamespace>
+    <AssemblyName>SPASv1.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.TemplateEngine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.CrystalReports.TemplateEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2, Version=10.0.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="EntityFramework, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Program Files (x86)\Microsoft ADO.NET Entity Framework 4.1\Binaries\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\OCX\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Contracts\BankReconService.cs" />
+    <Compile Include="Contracts\ProductionService.cs" />
+    <Compile Include="Contracts\TFWithdrawalRptService.cs" />
+    <Compile Include="Contracts\AuthorizationService.cs" />
+    <Compile Include="Contracts\BankMaintenanceService.cs" />
+    <Compile Include="Contracts\BIRReportService.cs" />
+    <Compile Include="Contracts\ChequeAssignService.cs" />
+    <Compile Include="Contracts\CMDMService.cs" />
+    <Compile Include="Contracts\COAService.cs" />
+    <Compile Include="Contracts\CollectionService.cs" />
+    <Compile Include="Contracts\CustomerService.cs" />
+    <Compile Include="Contracts\GLService.cs" />
+    <Compile Include="Contracts\InvoiceService.cs" />
+    <Compile Include="Contracts\JVService.cs" />
+    <Compile Include="Contracts\LogInService.cs" />
+    <Compile Include="Contracts\MISPService.cs" />
+    <Compile Include="Contracts\PaymentMaintenanceService.cs" />
+    <Compile Include="Contracts\PaymentRequestService.cs" />
+    <Compile Include="Contracts\PaymentService.cs" />
+    <Compile Include="Contracts\ServiceUnit.cs" />
+    <Compile Include="Contracts\SIMPService.cs" />
+    <Compile Include="Contracts\VendorService.cs" />
+    <Compile Include="Contracts\WitholdingTaxReportService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Rules\ARRules.cs" />
+    <Compile Include="Rules\AuthorizationRules.cs" />
+    <Compile Include="Rules\BankReconRules.cs" />
+    <Compile Include="Rules\CheckNameAuthorizationRules.cs" />
+    <Compile Include="Rules\ChequeAssignRules.cs" />
+    <Compile Include="Rules\CMDMRules.cs" />
+    <Compile Include="Rules\COARules.cs" />
+    <Compile Include="Rules\CollectionRules.cs" />
+    <Compile Include="Rules\CustomerRules.cs" />
+    <Compile Include="Rules\GLRules.cs" />
+    <Compile Include="Rules\InvoiceRules.cs" />
+    <Compile Include="Rules\JVRules.cs" />
+    <Compile Include="Rules\MISPRules.cs" />
+    <Compile Include="Rules\PaymentMaintenanceRules.cs" />
+    <Compile Include="Rules\PaymentRequestRules.cs" />
+    <Compile Include="Rules\PaymentRules.cs" />
+    <Compile Include="Rules\PLIBankMaintenanceRules.cs" />
+    <Compile Include="Rules\SIMPRules.cs" />
+    <Compile Include="Rules\VendorAddressRules.cs" />
+    <Compile Include="Rules\VendorTaxRules.cs" />
+    <Compile Include="Rules\VendorBankRules.cs" />
+    <Compile Include="Rules\IRules.cs" />
+    <Compile Include="Rules\VendorRules.cs" />
+    <Compile Include="Rules\WitheldTaxRules.cs" />
+    <Compile Include="Utilities\qryUpdateStatusAuth.cs" />
+    <Compile Include="Utilities\Utility.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SPASv1.Domain\SPASv1.Domain.csproj">
+      <Project>{B5923042-978C-4D29-B6D7-3E98DF8B41F1}</Project>
+      <Name>SPASv1.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SPASv1.Repository\SPASv1.Repository.csproj">
+      <Project>{6BD7F792-C5B4-44CB-9CD9-9CF159AB329D}</Project>
+      <Name>SPASv1.Repository</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

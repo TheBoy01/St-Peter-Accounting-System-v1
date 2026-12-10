@@ -1,0 +1,9 @@
+C:\Projects_Working_Copy\SPASv1_Development\SPASv1.Domain\bin\Debug\SPASv1.Domain.dll
+C:\Projects_Working_Copy\SPASv1_Development\SPASv1.Domain\bin\Debug\SPASv1.Domain.pdb
+C:\Projects_Working_Copy\SPASv1_Development\SPASv1.Domain\obj\Debug\SPASv1.Domain.csprojResolveAssemblyReference.cache
+C:\Projects_Working_Copy\SPASv1_Development\SPASv1.Domain\obj\Debug\SPASv1.Domain.dll
+C:\Projects_Working_Copy\SPASv1_Development\SPASv1.Domain\obj\Debug\SPASv1.Domain.pdb
+C:\SPASv1 Live Dev\SPASv1.Domain\bin\Debug\SPASv1.Domain.dll
+C:\SPASv1 Live Dev\SPASv1.Domain\bin\Debug\SPASv1.Domain.pdb
+C:\SPASv1 Live Dev\SPASv1.Domain\obj\Debug\SPASv1.Domain.dll
+C:\SPASv1 Live Dev\SPASv1.Domain\obj\Debug\SPASv1.Domain.pdb

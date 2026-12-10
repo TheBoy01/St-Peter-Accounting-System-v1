@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B5923042-978C-4D29-B6D7-3E98DF8B41F1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SPASv1.Domain</RootNamespace>
+    <AssemblyName>SPASv1.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar2, Version=10.0.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="EntityFramework, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Program Files (x86)\Microsoft ADO.NET Entity Framework 4.1\Binaries\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="LookUps\qryAdvancesReport.cs" />
+    <Compile Include="LookUps\qryAssignCheck.cs.cs" />
+    <Compile Include="LookUps\qryBankList.cs" />
+    <Compile Include="LookUps\qryBankReconList.cs" />
+    <Compile Include="LookUps\qryCOALookUp.cs" />
+    <Compile Include="LookUps\qryCustomerLookUp.cs" />
+    <Compile Include="LookUps\qryDashboard.cs" />
+    <Compile Include="LookUps\qryDefaultCMDM.cs" />
+    <Compile Include="LookUps\qryDefaultEntry.cs" />
+    <Compile Include="LookUps\qryGeneralLedger.cs" />
+    <Compile Include="LookUps\qryPRUploadedBatch.cs" />
+    <Compile Include="LookUps\qryRequestListByRefNo.cs" />
+    <Compile Include="LookUps\qryMISP_InvoiceList.cs" />
+    <Compile Include="LookUps\qryPostedInvoiceList.cs" />
+    <Compile Include="LookUps\qryDepartmentCOALookUp.cs" />
+    <Compile Include="LookUps\qryCOADivisionLookUp.cs" />
+    <Compile Include="LookUps\qryDeptSegment.cs" />
+    <Compile Include="LookUps\qryInvoiceLookUp.cs" />
+    <Compile Include="LookUps\qryPaymentPrintingList.cs" />
+    <Compile Include="LookUps\qryPaymentsList.cs" />
+    <Compile Include="LookUps\qryTaxListingReport.cs" />
+    <Compile Include="LookUps\qryTerritoryCOALookUp.cs" />
+    <Compile Include="LookUps\qryTrialBalance.cs" />
+    <Compile Include="LookUps\qryUploadCMDM.cs" />
+    <Compile Include="LookUps\qryUploadCMDMEntry.cs" />
+    <Compile Include="LookUps\qryUserFilter.cs" />
+    <Compile Include="LookUps\qryVendorAddress.cs" />
+    <Compile Include="LookUps\qryPaymentListingList.cs" />
+    <Compile Include="LookUps\vwChartOfAccount.cs" />
+    <Compile Include="LookUps\vwDashboard.cs" />
+    <Compile Include="Models\PayOutAccountVerificationDto.cs" />
+    <Compile Include="Models\RefAccountingBooks.cs" />
+    <Compile Include="Models\RefaccountingDate.cs" />
+    <Compile Include="Models\RefAccountingRptOutput.cs" />
+    <Compile Include="Models\RefAccountingRptType.cs" />
+    <Compile Include="Models\RefAccountMap.cs" />
+    <Compile Include="Models\RefAcctMapSetup.cs" />
+    <Compile Include="Models\RefAPDeductionList.cs" />
+    <Compile Include="Models\RefAPPaymentAcct.cs" />
+    <Compile Include="Models\RefBalanceSheetDtl.cs" />
+    <Compile Include="Models\RefBalanceSheetHdr.cs" />
+    <Compile Include="Models\RefBankAccount.cs" />
+    <Compile Include="Models\RefBankAssignClassID.cs" />
+    <Compile Include="Models\RefBankAssignment.cs" />
+    <Compile Include="Models\RefBankBranch.cs" />
+    <Compile Include="Models\refbankCurrency.cs" />
+    <Compile Include="Models\RefBankReconCols.cs" />
+    <Compile Include="Models\RefBatchNo.cs" />
+    <Compile Include="Models\RefBranch.cs" />
+    <Compile Include="Models\RefBranchEmail.cs" />
+    <Compile Include="Models\RefClassIDDesc.cs" />
+    <Compile Include="Models\RefCMDMAdvancesType.cs" />
+    <Compile Include="Models\RefCMDMSettlement.cs" />
+    <Compile Include="Models\RefCMDMType.cs" />
+    <Compile Include="Models\RefCOAPayment.cs" />
+    <Compile Include="Models\RefCompanyMain.cs" />
+    <Compile Include="Models\RefCSPCompDeduction.cs" />
+    <Compile Include="Models\RefDepartment.cs" />
+    <Compile Include="Models\RefDisbursementAccount.cs" />
+    <Compile Include="Models\RefDivision.cs" />
+    <Compile Include="Models\RefFreezeState.cs" />
+    <Compile Include="Models\RefFundType.cs" />
+    <Compile Include="Models\RefGLOption.cs" />
+    <Compile Include="Models\RefGLOption_COA.cs" />
+    <Compile Include="Models\RefGLOption_Output.cs" />
+    <Compile Include="Models\RefGLOption_SourceType.cs" />
+    <Compile Include="Models\RefGLSourceType.cs" />
+    <Compile Include="Models\RefGroupAccount.cs" />
+    <Compile Include="Models\RefGroupAccountType.cs" />
+    <Compile Include="Models\RefGroupCodeHdr.cs" />
+    <Compile Include="Models\RefIncomeStatementDtl.cs" />
+    <Compile Include="Models\RefIncomeStatementHdr.cs" />
+    <Compile Include="Models\refInvoicePosition.cs" />
+    <Compile Include="Models\RefInvoiceType.cs" />
+    <Compile Include="Models\RefISCombiAcct.cs" />
+    <Compile Include="Models\RefJVSubClass.cs" />
+    <Compile Include="Models\refLifeplanDirectory.cs" />
+    <Compile Include="Models\RefModulePayType.cs" />
+    <Compile Include="Models\RefPaymentRequestPurpose.cs" />
+    <Compile Include="Models\RefPaymentRequestStatus.cs" />
+    <Compile Include="Models\RefPaymentRequestType.cs" />
+    <Compile Include="Models\RefPaymentType.cs" />
+    <Compile Include="Models\RefPNBInstapayBank.cs" />
+    <Compile Include="Models\RefPREmailList.cs" />
+    <Compile Include="Models\RefPREmailNotify.cs" />
+    <Compile Include="Models\RefProdDocType.cs" />
+    <Compile Include="Models\RefProductionType.cs" />
+    <Compile Include="Models\RefQADetails.cs" />
+    <Compile Include="Models\RefReconClassID.cs" />
+    <Compile Include="Models\RefRptISBranchDtl.cs" />
+    <Compile Include="Models\RefRptISBranchHdr.cs" />
+    <Compile Include="Models\RefSignatories.cs" />
+    <Compile Include="Models\RefTerritory.cs" />
+    <Compile Include="Models\RefUnsuccessfulCC.cs" />
+    <Compile Include="Models\Report.cs" />
+    <Compile Include="Models\SMSApi.cs" />
+    <Compile Include="Models\TblAdviseHistory.cs" />
+    <Compile Include="Models\TblAPIStatus.cs" />
+    <Compile Include="Models\TblAPVBalance.cs" />
+    <Compile Include="Models\tblAsignatory.cs" />
+    <Compile Include="Models\TblAssignCheck.cs" />
+    <Compile Include="Models\TblAttachment.cs" />
+    <Compile Include="Models\TblAuthorizationDtl.cs" />
+    <Compile Include="Models\TblAuthorizationHdr.cs" />
+    <Compile Include="Models\tblAuthorizeUser.cs" />
+    <Compile Include="Models\TblBankReconDtl.cs" />
+    <Compile Include="Models\TblBankReconHdr.cs" />
+    <Compile Include="Models\TblBatchUploadInvoiceHdr.cs" />
+    <Compile Include="Models\TblCancellationRemarks.cs" />
+    <Compile Include="Models\TblCarboncopyemail.cs" />
+    <Compile Include="Models\TblCheckNameAuthorization.cs" />
+    <Compile Include="Models\TblCheckTracking.cs" />
+    <Compile Include="Models\TblChkHistory.cs" />
+    <Compile Include="Models\TblCMDM.cs" />
+    <Compile Include="Models\TblCollection.cs" />
+    <Compile Include="Models\TblCollectionDtl.cs" />
+    <Compile Include="Models\TblCollectionHdr.cs" />
+    <Compile Include="Models\TblCompanyAccess.cs" />
+    <Compile Include="Models\TblCreditAdviceEmail.cs" />
+    <Compile Include="Models\TblCSPDtl.cs" />
+    <Compile Include="Models\TblCSPHdr.cs" />
+    <Compile Include="Models\TblCustomer.cs" />
+    <Compile Include="Models\TblDashboardAccess.cs" />
+    <Compile Include="Models\TblDatasourcedtl.cs" />
+    <Compile Include="Models\TblDataSourceHdr.cs" />
+    <Compile Include="Models\TblDefaultEntry.cs" />
+    <Compile Include="Models\TblEntry.cs" />
+    <Compile Include="Models\TblGeneralLedger.cs" />
+    <Compile Include="Models\TblHistory.cs" />
+    <Compile Include="Models\TblInvoiceDtl.cs" />
+    <Compile Include="Models\TblInvoiceHdr.cs" />
+    <Compile Include="Models\TblInvoiceVendorAddress.cs" />
+    <Compile Include="Models\TblJournalVoucher.cs" />
+    <Compile Include="Models\TblJVReversal.cs" />
+    <Compile Include="Models\TblMISP.cs" />
+    <Compile Include="Models\TblOnEditingAPV.cs" />
+    <Compile Include="Models\TblOnPostingAPV.cs" />
+    <Compile Include="Models\tblPaymentDtl.cs" />
+    <Compile Include="Models\tblPaymentHdr.cs" />
+    <Compile Include="Models\TblPaymentRequestDtl.cs" />
+    <Compile Include="Models\TblPaymentRequestHdr.cs" />
+    <Compile Include="Models\TblPayrollDtl.cs" />
+    <Compile Include="Models\TblPayrollHdr.cs" />
+    <Compile Include="Models\TblPDC.cs" />
+    <Compile Include="Models\TblPREmailHistory.cs" />
+    <Compile Include="Models\TblPrepaymentExpense.cs" />
+    <Compile Include="Models\TblPrintedPayment.cs" />
+    <Compile Include="Models\TblPrintedWitheldTax.cs" />
+    <Compile Include="Models\TblProdCollectionDtl.cs" />
+    <Compile Include="Models\TblProdCollectionHdr.cs" />
+    <Compile Include="Models\TblProductionBatch.cs" />
+    <Compile Include="Models\TblProductionDtl.cs" />
+    <Compile Include="Models\TblProductionHdr.cs" />
+    <Compile Include="Models\TblRequestError.cs" />
+    <Compile Include="Models\TblROPCheck.cs" />
+    <Compile Include="Models\TblROPNo.cs" />
+    <Compile Include="Models\TblSplitPayment.cs" />
+    <Compile Include="Models\TblTrialBalance.cs" />
+    <Compile Include="Models\TblTrialBalance_ISBranch.cs" />
+    <Compile Include="Models\TblUnreconciled.cs" />
+    <Compile Include="Models\TblUpdatedChequeNo.cs" />
+    <Compile Include="Models\TblUploadedCollectionReport.cs" />
+    <Compile Include="Models\TblUploadedPRBatch.cs" />
+    <Compile Include="Models\TblUserAccess.cs" />
+    <Compile Include="Models\TblVendorContact.cs" />
+    <Compile Include="Models\TmpTFCABReport.cs" />
+    <Compile Include="Models\TmpTFCSPReport.cs" />
+    <Compile Include="Models\TmpTFROPReport.cs" />
+    <Compile Include="Models\TmpTFCSVReport.cs" />
+    <Compile Include="Models\TmpTFUSBReport.cs" />
+    <Compile Include="Models\YonduResponse.cs" />
+    <Compile Include="Parameter\ARParams.cs" />
+    <Compile Include="Parameter\BankReconParams.cs" />
+    <Compile Include="Parameter\CheckNameAuthorizationParams.cs" />
+    <Compile Include="Parameter\ChequeAssignParams.cs" />
+    <Compile Include="Parameter\CMDMParams.cs" />
+    <Compile Include="Parameter\COAParams.cs" />
+    <Compile Include="Parameter\CollectionParams.cs" />
+    <Compile Include="Parameter\CustomerParams.cs" />
+    <Compile Include="Parameter\GLParams.cs" />
+    <Compile Include="Parameter\InfoTextParams.cs" />
+    <Compile Include="Parameter\InvoiceParams.cs" />
+    <Compile Include="Parameter\JVParams.cs" />
+    <Compile Include="Parameter\MISPParams.cs" />
+    <Compile Include="Parameter\PaymentMaintenanceParams.cs" />
+    <Compile Include="Parameter\PaymentParams.cs" />
+    <Compile Include="Parameter\PaymentRequestParams.cs" />
+    <Compile Include="Parameter\PLIBankMaintenanceParams.cs" />
+    <Compile Include="Parameter\SIMPParams.cs" />
+    <Compile Include="Parameter\WitheldTaxParams.cs" />
+    <Compile Include="Views\qry2307rpt.cs" />
+    <Compile Include="Views\qryAdviseEmail.cs" />
+    <Compile Include="Views\qryAdvisePaymentList.cs" />
+    <Compile Include="Views\qryAdvisePaymentListCriteria.cs" />
+    <Compile Include="Views\qryAdviseSms.cs" />
+    <Compile Include="Views\qryBankReconCriteria.cs" />
+    <Compile Include="Views\qryBankReconReport.cs" />
+    <Compile Include="Views\qryBIRReportCriteria.cs" />
+    <Compile Include="Views\qryBIR_InputTaxReport.cs" />
+    <Compile Include="Views\qryCABList.cs" />
+    <Compile Include="Views\qryChkEndorsementList.cs" />
+    <Compile Include="Views\qryChkHistoryCriteria.cs" />
+    <Compile Include="Views\qryChkOverrideCriteria.cs" />
+    <Compile Include="Views\qryCommercialLoans.cs" />
+    <Compile Include="Views\qryCSPCollection.cs" />
+    <Compile Include="Views\qryCSPList.cs" />
+    <Compile Include="Views\qryBatchPaymentRequestList.cs" />
+    <Compile Include="Views\qryCSVList.cs" />
+    <Compile Include="Views\qryDataSource.cs" />
+    <Compile Include="Views\qryDistinctROPBatches.cs" />
+    <Compile Include="Views\qryFOP.cs" />
+    <Compile Include="Views\qryInventoryEmail.cs" />
+    <Compile Include="Views\qryISBranch.cs" />
+    <Compile Include="Views\qryISBranch_Branches.cs" />
+    <Compile Include="Views\qryISBranch_Division.cs" />
+    <Compile Include="Views\qryISBranch_Territory.cs" />
+    <Compile Include="Views\qryLookUpCriteria.cs" />
+    <Compile Include="Views\qryMktgCollection.cs" />
+    <Compile Include="Views\qryNewAssignCheck.cs" />
+    <Compile Include="Views\qryPaymentDetails.cs" />
+    <Compile Include="Views\qryPaymentDtl_MBTC.cs" />
+    <Compile Include="Views\qryPNBInstapay.cs" />
+    <Compile Include="Views\qryPNBPesonet.cs" />
+    <Compile Include="Views\qryPopPaymentInfoDtl.cs" />
+    <Compile Include="Views\qryPopPaymentInfoHdr.cs" />
+    <Compile Include="Views\qryPopPRAPVInfo.cs" />
+    <Compile Include="Views\qryPopPRAuthInfo.cs" />
+    <Compile Include="Views\qryPopPRPaymentInfo.cs" />
+    <Compile Include="Views\qryPopupRequestList.cs" />
+    <Compile Include="Views\qryPurchaseJournalPerTrx.cs" />
+    <Compile Include="Views\qryReadPRUploadedBatchCriteria.cs" />
+    <Compile Include="Views\qryReconReportCriteria.cs" />
+    <Compile Include="Views\qryReprintCriteria.cs" />
+    <Compile Include="Views\qryRequestListCriteria.cs" />
+    <Compile Include="Views\qryROPList.cs" />
+    <Compile Include="Views\qryRptEndorsedCheck.cs" />
+    <Compile Include="Views\qryRptManagerCriteria.cs" />
+    <Compile Include="Views\qrySplitPayment.cs" />
+    <Compile Include="Views\qryTrustFundIncome.cs" />
+    <Compile Include="Views\qryCreditAdvice.cs" />
+    <Compile Include="Views\qryCreditAdviceEmail.cs" />
+    <Compile Include="Views\qryEmailCredentials.cs" />
+    <Compile Include="Views\qryGetRequestInfoCriteria.cs" />
+    <Compile Include="Views\qryICR_DailySummary.cs" />
+    <Compile Include="Views\qryICR_DailySummaryCriteria.cs" />
+    <Compile Include="Views\qryICR_Uploading_Result.cs" />
+    <Compile Include="Views\qryAccountCodes.cs" />
+    <Compile Include="Views\qryChargeInfo.cs" />
+    <Compile Include="Views\qryCMDMCLI_Dtl.cs" />
+    <Compile Include="Views\qryCNAuthorizationAccount.cs" />
+    <Compile Include="Views\qryCollChecker.cs" />
+    <Compile Include="Views\qryCollectionView.cs" />
+    <Compile Include="Views\qryDepositoryBank.cs" />
+    <Compile Include="Views\qryEncodedRequestList.cs" />
+    <Compile Include="Views\qryIncomeStatementData.cs" />
+    <Compile Include="Views\qrySingleLoaderContents.cs" />
+    <Compile Include="Views\qryGetInvoiceInfoByRef.cs" />
+    <Compile Include="Views\qryGetInvoiceRefCOA.cs" />
+    <Compile Include="Views\qryGLReport.cs" />
+    <Compile Include="Views\qryGridInvoiceDtl.cs" />
+    <Compile Include="Views\qryGrid_BankInfo.cs" />
+    <Compile Include="Views\qryGrid_TaxInfo.cs" />
+    <Compile Include="Views\qryAccountCodesByAccountDept.cs" />
+    <Compile Include="Views\qryICRCheckNoList.cs" />
+    <Compile Include="Views\qryInvoiceBUDtl.cs" />
+    <Compile Include="Views\qryInvoiceBUHdr.cs" />
+    <Compile Include="Views\qryBatchLoaderContents.cs" />
+    <Compile Include="Views\qryInvoiceBU_ExcelDetails_RF.cs" />
+    <Compile Include="Views\qryInvoiceDtl.cs" />
+    <Compile Include="Views\qryInvoiceHdr.cs" />
+    <Compile Include="Views\qryInvoiceList.cs" />
+    <Compile Include="Views\qryInvoicePosting.cs" />
+    <Compile Include="Views\qryInvoiceTransaction.cs" />
+    <Compile Include="Views\qryInvoiceVendorATC.cs" />
+    <Compile Include="Views\qryInvoiceVendorBankList.cs" />
+    <Compile Include="Views\qryInvoiceWitholdingTax.cs" />
+    <Compile Include="Views\qryInvoice_TransStat.cs" />
+    <Compile Include="Views\qryISIMP_MPSI_PaymentList.cs" />
+    <Compile Include="Views\qryIssuedChequeList.cs" />
+    <Compile Include="Views\vw_CMDM.cs" />
+    <Compile Include="Views\vw_CMDMHistory.cs" />
+    <Compile Include="Views\vw_GroupAccount.cs" />
+    <Compile Include="Views\vw_JournalVoucher.cs" />
+    <Compile Include="Views\qryListing.cs" />
+    <Compile Include="Views\qryMatch.cs" />
+    <Compile Include="Views\qryPayablesAccounts.cs" />
+    <Compile Include="Views\qryPaymentCancelationCriteria.cs" />
+    <Compile Include="Views\qryPaymentCancellation.cs" />
+    <Compile Include="Views\qryPaymentDtl_UBP.cs" />
+    <Compile Include="Views\qryPaymentInquiry.cs" />
+    <Compile Include="Views\qryPaymentInquiryCriteria.cs" />
+    <Compile Include="Views\qryPaymentMaintenanceCriteria.cs" />
+    <Compile Include="Views\qryPaymentPrinting.cs" />
+    <Compile Include="Views\qryPaymentRequestList.cs" />
+    <Compile Include="Views\qryPaymentsListByBatch.cs" />
+    <Compile Include="Views\qryPaymentsTransactionCriteria.cs" />
+    <Compile Include="Views\qryPaymentTypeBankAccounts.cs" />
+    <Compile Include="Views\qryPayrollInfo.cs" />
+    <Compile Include="Views\qryPDCCriteria.cs" />
+    <Compile Include="Views\qryPDCInfos.cs" />
+    <Compile Include="Views\qryPLIBankMaintenanceCriteria.cs" />
+    <Compile Include="Views\qryPLIBankMaintenanceList.cs" />
+    <Compile Include="Views\qryPostedEntry.cs" />
+    <Compile Include="Views\qryShowInvoiceDtl.cs" />
+    <Compile Include="Views\qrySIMP_VendorList.cs" />
+    <Compile Include="Views\qryUnreconciledList.cs" />
+    <Compile Include="Views\qryUpdateStatusAuth.cs" />
+    <Compile Include="Views\qryUploadedRequestList.cs" />
+    <Compile Include="Views\qryUSBList.cs" />
+    <Compile Include="Views\qryUserList.cs" />
+    <Compile Include="Views\qryPRBatchUpload.cs" />
+    <Compile Include="Views\qryRequestForm.cs" />
+    <Compile Include="Views\qryRequestUpload.cs" />
+    <Compile Include="Views\qryTotalInvoiceDebitCredit.cs" />
+    <Compile Include="Views\qryTrxMonth.cs" />
+    <Compile Include="Views\qryVendor.cs" />
+    <Compile Include="Views\qryVendorAddressList.cs" />
+    <Compile Include="Views\qryVendorATCList.cs" />
+    <Compile Include="Views\qryVendorBankAccount.cs" />
+    <Compile Include="LookUps\qryVendorLookUp.cs" />
+    <Compile Include="LookUps\qryVendorATC.cs" />
+    <Compile Include="Models\DBConnectionString.cs" />
+    <Compile Include="Models\RefAddressType.cs" />
+    <Compile Include="Models\RefATC.cs" />
+    <Compile Include="Models\RefATCType.cs" />
+    <Compile Include="Models\RefBank.cs" />
+    <Compile Include="Models\RefBankAcctType.cs" />
+    <Compile Include="Models\RefCategory.cs" />
+    <Compile Include="Models\RefCompany.cs" />
+    <Compile Include="Models\RefNormalBalance.cs" />
+    <Compile Include="Models\RefType.cs" />
+    <Compile Include="Models\RefVendorType.cs" />
+    <Compile Include="Models\refZipcode.cs" />
+    <Compile Include="Models\TblChartOfAccounts.cs" />
+    <Compile Include="Models\TblChartOfAccountsDepartment .cs" />
+    <Compile Include="Models\TblChartOfAccountsDivision.cs" />
+    <Compile Include="Models\TblChartOfAccountsTerritory.cs" />
+    <Compile Include="Models\TblEmployee.cs" />
+    <Compile Include="Models\TblPerson.cs" />
+    <Compile Include="Models\TblUser.cs" />
+    <Compile Include="Models\TblVendor.cs" />
+    <Compile Include="Models\TblVendorAddress.cs" />
+    <Compile Include="Models\TblVendorATC.cs" />
+    <Compile Include="Models\TblVendorBankAccount.cs" />
+    <Compile Include="Models\tmpVendorAddress.cs" />
+    <Compile Include="Parameter\VendorParams.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Views\qryATC.cs" />
+    <Compile Include="Views\qryBankAccount_Info.cs" />
+    <Compile Include="Views\qryCoa.cs" />
+    <Compile Include="Views\qryCOADepartment.cs" />
+    <Compile Include="Views\qryCOADivision.cs" />
+    <Compile Include="Views\qryCOATerritory.cs" />
+    <Compile Include="Views\qryTaxInfo.cs" />
+    <Compile Include="Views\qryVendorAddressInfo.cs" />
+    <Compile Include="Views\qryVendorIDAndName.cs" />
+    <Compile Include="Views\qryVendorList.cs" />
+    <Compile Include="Views\qryVendorName.cs" />
+    <Compile Include="Views\qryVendorTaxList.cs" />
+    <Compile Include="Views\qryVerifiyList.cs" />
+    <Compile Include="Views\qryVoidAPV.cs" />
+    <Compile Include="Views\qryVoidAPVCriteria.cs" />
+    <Compile Include="Views\qryWithHoldingTax.cs" />
+    <Compile Include="Views\rptAPVStatExcel.cs" />
+    <Compile Include="Views\rptATCList.cs" />
+    <Compile Include="Views\rptVendorBankAcctList.cs" />
+    <Compile Include="Views\rptVendorContactList.cs" />
+    <Compile Include="Views\vw_JVHistory.cs" />
+    <Compile Include="Views\vw_ProdCollection.cs" />
+    <Compile Include="Views\vw_Production.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

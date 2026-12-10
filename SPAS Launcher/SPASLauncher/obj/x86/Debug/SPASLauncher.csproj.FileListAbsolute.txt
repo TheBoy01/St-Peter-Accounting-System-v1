@@ -1,0 +1,42 @@
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.exe
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.Properties.Resources.resources
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.csproj.GenerateResource.Cache
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.csprojResolveAssemblyReference.cache
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.SPASv1Launcher.resources
+\\vincent_itd\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+\\vincent_itd\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.exe.config
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.exe.config
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\ResolveAssemblyReference.cache
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.Properties.Resources.resources
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\GenerateResource.read.1.tlog
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\GenerateResource.write.1.tlog
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.SPASv1Launcher.resources
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.exe
+\\splpdevserver\sis$\SPASv1\Launcher\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.pdb
+\\splpdevserver\SPASv1\Launcher\SPASLauncher\SPASLauncher\bin\Debug\SPASLauncher.exe.config
+\\splpdevserver\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+\\splpdevserver\SPASv1\Launcher\SPASLauncher\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\bin\Debug\SPASLauncher.exe.config
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\bin\Debug\SPASLauncher.exe
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\bin\Debug\SPASLauncher.pdb
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.csprojResolveAssemblyReference.cache
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.SPASv1Launcher.resources
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.Properties.Resources.resources
+C:\Users\Vincent\Desktop\Project\Project Launchers\SPAS Launcher XP\SPASLauncher\obj\x86\Debug\SPASLauncher.csproj.GenerateResource.Cache
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\bin\Debug\SPASLauncher.exe.config
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.exe
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.pdb
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\bin\Debug\SPASLauncher.exe
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\bin\Debug\SPASLauncher.pdb
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.csprojResolveAssemblyReference.cache
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.SPASv1Launcher.resources
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.Properties.Resources.resources
+C:\Projects_Working_Copy\SPASv1_Development\SPAS Launcher\SPASLauncher\obj\x86\Debug\SPASLauncher.csproj.GenerateResource.Cache

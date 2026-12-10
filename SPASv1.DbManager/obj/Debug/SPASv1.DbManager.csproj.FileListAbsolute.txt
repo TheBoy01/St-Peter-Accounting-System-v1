@@ -1,0 +1,4 @@
+c:\users\rob\documents\visual studio 2010\Projects\SPASv1\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.dll
+c:\users\rob\documents\visual studio 2010\Projects\SPASv1\SPASv1.DbManager\bin\Debug\SPASv1.DbManager.pdb
+c:\users\rob\documents\visual studio 2010\Projects\SPASv1\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.dll
+c:\users\rob\documents\visual studio 2010\Projects\SPASv1\SPASv1.DbManager\obj\Debug\SPASv1.DbManager.pdb

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SPISv5Model" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="SPISv5Entities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="tblUsers" EntityType="SPISv5Model.tblUsers" />
+  </EntityContainer>
+  <EntityType Name="tblUsers">
+    <Key>
+      <PropertyRef Name="EmpCode" />
+      <PropertyRef Name="UserName" />
+    </Key>
+    <Property Name="EmpCode" Type="String" Nullable="false" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="UserGroupCode" Type="String" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="UserName" Type="String" Nullable="false" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="UserPassword" Type="String" Nullable="false" MaxLength="32" Unicode="false" FixedLength="false" />
+    <Property Name="Deactivated" Type="Byte" />
+    <Property Name="PasswordExpiration" Type="DateTime" />
+    <Property Name="DBUserName" Type="String" Nullable="false" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="DeptCode" Type="String" MaxLength="10" Unicode="false" FixedLength="false" />
+    <Property Name="AuditUser" Type="String" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="AuditDate" Type="DateTime" />
+    <Property Name="UploadStat" Type="Byte" />
+    <Property Name="EditUser" Type="String" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="EditDate" Type="DateTime" />
+    <Property Name="UploadedBy" Type="String" MaxLength="25" Unicode="false" FixedLength="false" />
+    <Property Name="DateUploaded" Type="DateTime" />
+    <Property Name="UploadType" Type="String" MaxLength="6" Unicode="false" FixedLength="false" />
+    <Property Name="FromBkp" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+  </EntityType>
+</Schema>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SPASModel.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityContainer Name="SPASModelStoreContainer">
+    <EntitySet Name="TblUser" EntityType="SPASModel.Store.TblUser" store:Type="Tables" Schema="dbo" />
+  </EntityContainer>
+  <EntityType Name="TblUser">
+    <Key>
+      <PropertyRef Name="EmpCode" />
+      <PropertyRef Name="UserName" />
+    </Key>
+    <Property Name="EmpCode" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="UserName" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="UserPassword" Type="varchar" Nullable="false" MaxLength="100" />
+    <Property Name="RememberMe" Type="bit" Nullable="false" />
+    <Property Name="Administrator" Type="bit" Nullable="false" />
+    <Property Name="ClientName" Type="varchar" MaxLength="25" />
+    <Property Name="Active" Type="bit" Nullable="false" />
+    <Property Name="PasswordExpiration" Type="datetime" Nullable="false" />
+    <Property Name="AuditUser" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="AuditDate" Type="datetime" Nullable="false" />
+    <Property Name="EditUser" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="EditDate" Type="datetime" Nullable="false" />
+  </EntityType>
+</Schema>

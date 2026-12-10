@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SPISv5Model.Store" Alias="Self" Provider="System.Data.SqlClient" ProviderManifestToken="2008" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityContainer Name="SPISv5ModelStoreContainer">
+    <EntitySet Name="tblUsers" EntityType="SPISv5Model.Store.tblUsers" store:Type="Tables" Schema="dbo" />
+  </EntityContainer>
+  <EntityType Name="tblUsers">
+    <Key>
+      <PropertyRef Name="EmpCode" />
+      <PropertyRef Name="UserName" />
+    </Key>
+    <Property Name="EmpCode" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="UserGroupCode" Type="varchar" MaxLength="25" />
+    <Property Name="UserName" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="UserPassword" Type="varchar" Nullable="false" MaxLength="32" />
+    <Property Name="Deactivated" Type="tinyint" />
+    <Property Name="PasswordExpiration" Type="datetime" />
+    <Property Name="DBUserName" Type="varchar" Nullable="false" MaxLength="25" />
+    <Property Name="DeptCode" Type="varchar" MaxLength="10" />
+    <Property Name="AuditUser" Type="varchar" MaxLength="25" />
+    <Property Name="AuditDate" Type="datetime" />
+    <Property Name="UploadStat" Type="tinyint" />
+    <Property Name="EditUser" Type="varchar" MaxLength="25" />
+    <Property Name="EditDate" Type="datetime" />
+    <Property Name="UploadedBy" Type="varchar" MaxLength="25" />
+    <Property Name="DateUploaded" Type="datetime" />
+    <Property Name="UploadType" Type="varchar" MaxLength="6" />
+    <Property Name="FromBkp" Type="varchar" MaxLength="50" />
+  </EntityType>
+</Schema>
